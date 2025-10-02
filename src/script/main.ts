@@ -3,10 +3,7 @@ import * as THREE from 'three';
 import vertexSrc   from './shaders/vertex.glsl?raw';
 import fragmentSrc from './shaders/fragment.glsl?raw';
 
-/* ---------------------------------------------------------- */
-/* HTML ➔ data-attribute decides which mask we show           */
-/* <body data-shape="circle"> …                               */
-/* ---------------------------------------------------------- */
+
 const bg = document.getElementById('hero_bg')
 const shapeAttr  = bg?.getAttribute('data-shape') ?? 'square';
 const pixelSizeAttr = bg?.getAttribute('data-pixel-size') ?? '4';
@@ -35,7 +32,6 @@ const uniforms = {
   uClickTimes : { value: new Float32Array(MAX_CLICKS) },
   uShapeType  : { value: SHAPE_MAP[shapeAttr] ?? 0 },
   uPixelSize  : { value: parseFloat(pixelSizeAttr) || 4 },
-  /* … the rest of your uniforms unchanged … */
 };
 
 /* ---------- scene / camera / quad ------------------------ */
