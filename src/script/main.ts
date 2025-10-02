@@ -1,5 +1,4 @@
 import * as THREE from 'three';
-// import GUI from 'lil-gui';
 import vertexSrc   from './shaders/vertex.glsl?raw';
 import fragmentSrc from './shaders/fragment.glsl?raw';
 
